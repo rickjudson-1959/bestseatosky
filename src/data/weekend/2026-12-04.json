@@ -1,0 +1,590 @@
+{
+  "slug": "2026-12-04",
+  "title": "Sea to Sky weekend: Dec 4 to 6, 2026",
+  "description": "What’s on in Whistler, Squamish, Pemberton, Britannia Beach and Horseshoe Bay this weekend: the film festival, holiday markets, parades, Santa trains and live music.",
+  "masthead": "Sea to Sky weekend: Dec 4–6",
+  "startDate": "2026-12-04",
+  "endDate": "2026-12-06",
+  "intro": "What’s on in Whistler, Squamish, Pemberton, Britannia Beach and Horseshoe Bay this weekend: the film festival, holiday markets, parades, Santa trains and live music.",
+  "days": [
+    {
+      "heading": "Friday, December 4",
+      "countLabel": "4 happenings",
+      "towns": [
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "From 11:45 AM",
+              "timeTone": "clock",
+              "name": "Whistler Film Festival: Day 3",
+              "venue": "Maury Young Arts Centre & Squamish Lil’wat Cultural Centre, Whistler",
+              "blurb": "Day three of the festival. How We Stand screens at 3:30 PM at the Maury Young Arts Centre; the ShortWork: The Dark Side of the Snow Cone shorts program is 11:45 AM. At the Squamish Lil’wat Cultural Centre, Seahorse at 5:45 PM and Inheritance at 8:00 PM. Filmmaker After Party tonight.",
+              "sources": [
+                {
+                  "label": "whistler.com: Whistler Film Festival",
+                  "href": "https://www.whistler.com/blog/post/whistler-film-festival/"
+                },
+                {
+                  "label": "indigenousbc.com: WFF at the SLCC",
+                  "href": "https://www.indigenousbc.com/events/whistler-film-festival-at-the-slcc/"
+                }
+              ],
+              "badges": [
+                "Runs Dec 2–6"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "Day 1 of 3",
+              "timeTone": "span",
+              "name": "Photos with Santa at the Summit",
+              "venue": "Summit Lodge, Sea to Sky Gondola, Squamish",
+              "blurb": "Pre-booked photo sessions with Santa at the Summit Lodge, 9:30 AM–1:30 PM. $30 for one digital photo, $40 for two; gondola lift ticket not included. Walk the decorated Spirit Trail after.",
+              "sources": [
+                {
+                  "label": "seatoskygondola.com: Santa Photos FAQ",
+                  "href": "https://www.seatoskygondola.com/faq-santa-photos/"
+                }
+              ],
+              "badges": [
+                "Pre-booking required"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "4:00–8:00 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "101 Church Street, Britannia Beach",
+              "blurb": "Friday evening makers market under the village lights: local artisans, handmade gifts and holiday finds. Free.",
+              "sources": [
+                {
+                  "label": "exploresquamish.com: Britannia Village Holiday Makers Market",
+                  "href": "https://www.exploresquamish.com/event/britannia-village-holiday-makers-market/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Horseshoe Bay",
+          "entries": [
+            {
+              "time": "6:30–8:30 PM",
+              "timeTone": "clock",
+              "name": "Caroling Bonfire at the Beach",
+              "venue": "Horseshoe Bay East Beach (beside the ferry terminal), West Vancouver",
+              "blurb": "Festive live music, holiday carols, crafts, sweet treats and warm drinks on the beach, hosted by the Horseshoe Bay Business Association and Royal Canadian Marine Search and Rescue Station #1, with a visit from Santa.",
+              "sources": [
+                {
+                  "label": "westvancouver.ca: Caroling Bonfire at the beach",
+                  "href": "https://www.westvancouver.ca/events-meetings/caroling-bonfire-beach-2026"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Saturday, December 5",
+      "countLabel": "16 happenings",
+      "towns": [
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "10:00 AM–2:00 PM",
+              "timeTone": "clock",
+              "name": "Whistler Waldorf School Winter Faire",
+              "venue": "Whistler Waldorf School, Kirkpatrick Way",
+              "blurb": "Annual Winter Faire: crafts, beeswax candle making, the Cookie Fairy, puppet shows at 10:30 AM and 12:00 PM, student artisan market, bake sale and café. Tickets $30.27 (one child + accompanying adult).",
+              "sources": [
+                {
+                  "label": "eventbrite.ca: Whistler Waldorf School Winter Faire",
+                  "href": "https://www.eventbrite.ca/e/whistler-waldorf-school-winter-faire-saturday-december-5-2026-tickets-2005048787899?aff=ebdssbdestsearch"
+                }
+              ]
+            },
+            {
+              "time": "Day 1 of 2",
+              "timeTone": "span",
+              "name": "SEEK Bespoke Market at the Museum",
+              "venue": "Audain Art Museum, 4350 Blackcomb Way",
+              "blurb": "Two-day holiday market with 35+ creative brands: vintage, slow fashion, jewellery, wellness and more. 11:00 AM–5:00 PM; $7 adult weekend pass includes gallery entry; members and under-15s free.",
+              "sources": [
+                {
+                  "label": "audainartmuseum.com: December events",
+                  "href": "https://audainartmuseum.com/events/2026/12/"
+                }
+              ],
+              "badges": [
+                "Runs Sat–Sun"
+              ]
+            },
+            {
+              "time": "5:00 PM",
+              "timeTone": "clock",
+              "name": "Whistler Film Festival: Queens For A Day (BC premiere)",
+              "venue": "Rainbow Theatre, Whistler Conference Centre",
+              "blurb": "Chris Carter’s self-financed feature has its BC premiere at 5:00 PM. Earlier, the free family screening Northern Tails: On the Air is 3:00 PM at the Aava Whistler Hotel, and the festival’s Awards Ceremony is tonight.",
+              "sources": [
+                {
+                  "label": "whistler.com: Whistler Film Festival",
+                  "href": "https://www.whistler.com/blog/post/whistler-film-festival/"
+                }
+              ]
+            },
+            {
+              "time": "6:30–8:30 PM",
+              "timeTone": "clock",
+              "name": "The Guidebook: Whistler Search & Rescue Fundraiser Screening",
+              "venue": "icebreaker Whistler, 4340 Lorimer Rd #126",
+              "blurb": "Special screening of The Guidebook at icebreaker’s grand opening, supporting Whistler Search and Rescue, with a photography slideshow by Matt Gunn. Doors 6:30 PM, screening 7:00 PM. Tickets $23.76.",
+              "sources": [
+                {
+                  "label": "eventbrite.ca: The Guidebook Screening",
+                  "href": "https://www.eventbrite.ca/e/the-guidebook-screening-whistler-search-rescue-fundraiser-tickets-2004781117289"
+                }
+              ]
+            },
+            {
+              "time": "7:00 PM–2:00 AM",
+              "timeTone": "clock",
+              "name": "VOL 8 Launch Party",
+              "venue": "Maxx Fish, 4232 Village Stroll",
+              "blurb": "Launch party for VOL 8 magazine. Tickets $45.",
+              "sources": [
+                {
+                  "label": "artswhistler.com: upcoming events",
+                  "href": "https://artswhistler.com/calendar-upcoming/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "9:00 AM",
+              "timeTone": "clock",
+              "name": "Squamish Mamquam Parkrun",
+              "venue": "Squamish",
+              "blurb": "Weekly free 5K community run and walk.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: Squamish events",
+                  "href": "https://whistlerroam.com/squamish/events"
+                }
+              ],
+              "badges": [
+                "Free"
+              ],
+              "warnings": [
+                "Start point: check the parkrun listing"
+              ]
+            },
+            {
+              "time": "10:00 AM–2:00 PM",
+              "timeTone": "clock",
+              "name": "Squamish Farmers’ Market",
+              "venue": "37996 Cleveland Ave, Downtown Squamish",
+              "blurb": "Weekly winter market next to Junction Park: local farms, bakers, makers and food trucks. Winter hours 10 AM–2 PM, runs Saturdays through Dec 19.",
+              "sources": [
+                {
+                  "label": "squamishfarmersmarket.com",
+                  "href": "https://squamishfarmersmarket.com/"
+                }
+              ],
+              "badges": [
+                "Runs Saturdays"
+              ]
+            },
+            {
+              "time": "Day 2 of 3",
+              "timeTone": "span",
+              "name": "Photos with Santa at the Summit",
+              "venue": "Summit Lodge, Sea to Sky Gondola, Squamish",
+              "blurb": "Pre-booked photo sessions with Santa at the Summit Lodge, 9:30 AM–1:30 PM. $30 for one digital photo, $40 for two; gondola lift ticket not included. Walk the decorated Spirit Trail after.",
+              "sources": [
+                {
+                  "label": "seatoskygondola.com: Santa Photos FAQ",
+                  "href": "https://www.seatoskygondola.com/faq-santa-photos/"
+                }
+              ],
+              "badges": [
+                "Pre-booking required"
+              ]
+            },
+            {
+              "time": "Day 1 of 2",
+              "timeTone": "span",
+              "name": "North Pole Express",
+              "venue": "Railway Museum of BC, 39645 Government Rd, Squamish",
+              "blurb": "Christmas train ride to the North Pole with onboard entertainment, cookies and a visit with Santa and Mrs. Claus. Departures 11:00 AM, 1:00, 3:00 and 5:00 PM; tickets $48.76–$75.26 per seat (5:00 PM dusk ride is Platinum). Book through the museum (the only authorized seller).",
+              "sources": [
+                {
+                  "label": "wcra.org: North Pole Express",
+                  "href": "https://www.wcra.org/north-pole-express/"
+                }
+              ],
+              "badges": [
+                "Book ahead: sells out"
+              ]
+            },
+            {
+              "time": "Day 1 of 2",
+              "timeTone": "span",
+              "name": "Enchanted Forest at the Squamish Canyon",
+              "venue": "Squamish Canyon, 39180 Powerhouse Springs Rd",
+              "blurb": "Hunt for forest animal figures along the boardwalk, with holiday movies in the Forest Lounge (Movies on the Boardwalk at noon today). Open 10:00 AM–4:00 PM (last entry 3:00 PM). Ticketed; leashed dogs welcome.",
+              "sources": [
+                {
+                  "label": "exploresquamish.com: Enchanted Forest",
+                  "href": "https://www.exploresquamish.com/event/enchanted-forest/"
+                }
+              ],
+              "badges": [
+                "Runs Dec 5–24"
+              ]
+            },
+            {
+              "time": "5:00–6:30 PM",
+              "timeTone": "clock",
+              "name": "Downtown Squamish Holiday Parade",
+              "venue": "Downtown Squamish (Log Sort on Galbraith Ave, along Vancouver St and Cleveland Ave to Pemberton Ave)",
+              "blurb": "Festive floats, community groups and local businesses roll through downtown at dusk, with shops open late afterwards. Free and family friendly.",
+              "sources": [
+                {
+                  "label": "downtownsquamish.com: Holiday Parade",
+                  "href": "https://www.downtownsquamish.com/events-festivals/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "From 6:30 PM",
+              "timeTone": "clock",
+              "name": "Sing Along with Santa at The Ledge",
+              "venue": "Downtown Squamish",
+              "blurb": "A sing-along with Santa in downtown Squamish, straight after the parade.",
+              "sources": [
+                {
+                  "label": "Downtown Squamish on Instagram",
+                  "href": "https://www.instagram.com/p/DgX0NmItvJS/"
+                }
+              ]
+            },
+            {
+              "time": "8:00–10:30 PM",
+              "timeTone": "clock",
+              "name": "Jesse Roper",
+              "venue": "Brackendale Art Gallery, 41950 Government Rd, Squamish",
+              "blurb": "Soulful roots-rock from the modern-day troubadour, all-ages standing show with a dance floor. Caribbean-inspired dinner seatings 5:00–9:00 PM upstairs.",
+              "sources": [
+                {
+                  "label": "eventbrite.ca: Jesse Roper",
+                  "href": "https://www.eventbrite.ca/e/jesse-roper-tickets-1994906223215?aff=oddtdtcreator"
+                }
+              ],
+              "warnings": [
+                "Advance tickets sold out ($35 at the door)"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "Day 1 of 2",
+              "timeTone": "span",
+              "name": "A Magic Haul-iday",
+              "venue": "Britannia Mine Museum, 150 Copper Dr, Britannia Beach",
+              "blurb": "Free community holiday event on the museum’s lower site: photos with Santa in the Machine Shop (bring your own camera), gold panning, hot chocolate and a sweet treat. 10:00 AM–3:00 PM; underground tour and BOOM! are regular admission.",
+              "sources": [
+                {
+                  "label": "todocanada.ca: A Magic Haul-iday",
+                  "href": "https://www.todocanada.ca/city/vancouver/event/a-magic-haul-iday/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemberton",
+          "entries": [
+            {
+              "time": "10:00 AM–3:00 PM",
+              "timeTone": "clock",
+              "name": "Pemberton Holiday Bazaar",
+              "venue": "Pemberton Community Centre",
+              "blurb": "Festive favourite and key fundraiser for the Pemberton Children’s Centre: handmade crafts, art, jewellery, cozy clothing, home décor, wood and metal treasures, apothecary treats and baked goods.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                }
+              ]
+            },
+            {
+              "time": "Santa arrives 5:15 PM",
+              "timeTone": "clock",
+              "name": "Community Christmas Tree Lighting and Santa Claus",
+              "venue": "Downtown Community Barn, 7440 Frontier St, Pemberton",
+              "blurb": "Lighting of the community Christmas tree with a brief visit from Santa, hot chocolate and candy canes. Bring a decoration to hang on the tree.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                },
+                {
+                  "label": "allevents.in: Pemberton",
+                  "href": "https://allevents.in/pemberton/"
+                }
+              ],
+              "warnings": [
+                "Venue per community listing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sunday, December 6",
+      "countLabel": "12 happenings",
+      "towns": [
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "Day 2 of 2",
+              "timeTone": "span",
+              "name": "SEEK Bespoke Market at the Museum",
+              "venue": "Audain Art Museum, 4350 Blackcomb Way",
+              "blurb": "Final day of the two-day holiday market with 35+ creative brands: vintage, slow fashion, jewellery, wellness and more. 11:00 AM–5:00 PM; $7 adult weekend pass includes gallery entry; members and under-15s free.",
+              "sources": [
+                {
+                  "label": "audainartmuseum.com: December events",
+                  "href": "https://audainartmuseum.com/events/2026/12/"
+                }
+              ],
+              "badges": [
+                "Runs Sat–Sun"
+              ]
+            },
+            {
+              "time": "6:30 PM",
+              "timeTone": "clock",
+              "name": "Whistler Film Festival, closing night: The Lightkeeper",
+              "venue": "Rainbow Theatre, Whistler Conference Centre",
+              "blurb": "The festival closes with the Canadian premiere of The Lightkeeper, a Canadian-Irish co-production set on Ireland’s Atlantic coast in 1924. Earlier: The Bryce Lee Story at 10:30 AM and Ancestral Beasts at 6:15 PM, both at the Maury Young Arts Centre.",
+              "sources": [
+                {
+                  "label": "whistlerfilmfestival.com: opening & closing night films",
+                  "href": "https://www.whistlerfilmfestival.com/news/2026/opening-closing-night-films"
+                },
+                {
+                  "label": "whistler.com",
+                  "href": "https://www.whistler.com/blog/post/whistler-film-festival/"
+                }
+              ]
+            },
+            {
+              "time": "5:00–6:00 PM",
+              "timeTone": "clock",
+              "name": "Lighting Up Whistler: Grand Menorah Lighting",
+              "venue": "Whistler Brewhouse patio, near Olympic Plaza",
+              "blurb": "Chabad of Whistler lights a 10-foot menorah, with a live DJ, LED robot, Hebrew School musical performance, children’s crafts, latkes, doughnuts and hot cocoa. Free; everyone welcome.",
+              "sources": [
+                {
+                  "label": "artswhistler.com: Grand Menorah Lighting",
+                  "href": "https://artswhistler.com/calendar/lighting-up-whistler-grand-menorah-lighting/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "6:00 PM doors",
+              "timeTone": "clock",
+              "name": "Make It Snow Series: WAYWARD (Untold History of Women’s Snowboarding)",
+              "venue": "Longhorn Saloon, 4280 Mountain Square",
+              "blurb": "Week 8 of the weekly mountain film night: Mia Lambson Brady’s documentary on the women who changed snowboarding, presented by YETI with a Babe Rave after.",
+              "sources": [
+                {
+                  "label": "gibbonswhistler.com: events calendar",
+                  "href": "https://gibbonswhistler.com/calendar/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "Day 3 of 3",
+              "timeTone": "span",
+              "name": "Photos with Santa at the Summit",
+              "venue": "Summit Lodge, Sea to Sky Gondola, Squamish",
+              "blurb": "Final day of pre-booked photo sessions with Santa at the Summit Lodge, 9:30 AM–1:30 PM. $30 for one digital photo, $40 for two; gondola lift ticket not included. Walk the decorated Spirit Trail after.",
+              "sources": [
+                {
+                  "label": "seatoskygondola.com: Santa Photos FAQ",
+                  "href": "https://www.seatoskygondola.com/faq-santa-photos/"
+                }
+              ],
+              "badges": [
+                "Pre-booking required"
+              ]
+            },
+            {
+              "time": "Day 2 of 2",
+              "timeTone": "span",
+              "name": "North Pole Express",
+              "venue": "Railway Museum of BC, 39645 Government Rd, Squamish",
+              "blurb": "Christmas train ride to the North Pole with onboard entertainment, cookies and a visit with Santa and Mrs. Claus. Departures 11:00 AM, 1:00, 3:00 and 5:00 PM; tickets $48.76–$75.26 per seat (5:00 PM dusk ride is Platinum). Book through the museum (the only authorized seller).",
+              "sources": [
+                {
+                  "label": "wcra.org: North Pole Express",
+                  "href": "https://www.wcra.org/north-pole-express/"
+                }
+              ],
+              "badges": [
+                "Book ahead: sells out"
+              ]
+            },
+            {
+              "time": "Day 2 of 2",
+              "timeTone": "span",
+              "name": "Enchanted Forest at the Squamish Canyon",
+              "venue": "Squamish Canyon, 39180 Powerhouse Springs Rd",
+              "blurb": "Hunt for forest animal figures along the boardwalk, with holiday movies in the Forest Lounge. Open 10:00 AM–4:00 PM (last entry 3:00 PM). Ticketed; leashed dogs welcome.",
+              "sources": [
+                {
+                  "label": "exploresquamish.com: Enchanted Forest",
+                  "href": "https://www.exploresquamish.com/event/enchanted-forest/"
+                }
+              ],
+              "badges": [
+                "Runs Dec 5–24"
+              ]
+            },
+            {
+              "time": "10:00 AM–3:00 PM",
+              "timeTone": "clock",
+              "name": "2026 Holiday Artisan Market @ The BAG",
+              "venue": "Brackendale Art Gallery, 41950 Government Rd, Squamish",
+              "blurb": "20+ years running: local artisans, makers and small businesses, handmade art, jewellery, ceramics, home goods and unique gifts, with festive music. Free entry; bring canned goods for the holiday food drive supporting Under One Roof.",
+              "sources": [
+                {
+                  "label": "eventbrite.ca: Holiday Artisan Market @ The BAG",
+                  "href": "https://www.eventbrite.ca/e/2026-holiday-artisan-market-the-bag-tickets-2004455451213?aff=ebdsshother"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "10:00 AM–3:00 PM",
+              "timeTone": "clock",
+              "name": "Valleycraft Maker’s Market",
+              "venue": "Smoke Bluff Coffee House, 1907 Maple Dr, Squamish",
+              "blurb": "Local artisan market: ceramics, textiles, art and more from Squamish makers.",
+              "sources": [
+                {
+                  "label": "Valleycraft Maker’s Market flyer on Instagram",
+                  "href": "https://www.instagram.com/p/DgTdBguJBKQ/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "Day 2 of 2",
+              "timeTone": "span",
+              "name": "A Magic Haul-iday",
+              "venue": "Britannia Mine Museum, 150 Copper Dr, Britannia Beach",
+              "blurb": "Free community holiday event on the museum’s lower site: photos with Santa in the Machine Shop (bring your own camera), gold panning, hot chocolate and a sweet treat. 10:00 AM–3:00 PM; underground tour and BOOM! are regular admission.",
+              "sources": [
+                {
+                  "label": "todocanada.ca: A Magic Haul-iday",
+                  "href": "https://www.todocanada.ca/city/vancouver/event/a-magic-haul-iday/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "1:00–5:00 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "101 Church Street, Britannia Beach",
+              "blurb": "Sunday afternoon makers market in the village: local artisans, thoughtful gifts and holiday finds under the festive lights. Free.",
+              "sources": [
+                {
+                  "label": "exploresquamish.com: Britannia Village Holiday Makers Market",
+                  "href": "https://www.exploresquamish.com/event/britannia-village-holiday-makers-market/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemberton",
+          "entries": [
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "Photos with Santa at Sunstone",
+              "venue": "Sunstone, Pemberton",
+              "blurb": "Photos with Santa in support of the Sea to Sky Community Services Pemberton Food Bank: minimum $10 donation, professional photos by Charlie Knight Photography, digital photos after the event. Reserve a time slot or walk in; well-behaved dogs on leash welcome.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                }
+              ],
+              "warnings": [
+                "Time not listed: reserve a slot via Sunstone"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Confirm before you go. Times were researched on Dec 1, 2026 from the source pages linked above. Check the event pages directly before heading out, especially listings marked with time warnings.",
+    "Events without stated times were listed on their source calendars with no start time given; those marked “unconfirmed” had conflicting times across sources."
+  ]
+}
