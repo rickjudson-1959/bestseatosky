@@ -1,0 +1,769 @@
+{
+  "slug": "2026-12-11",
+  "title": "Sea to Sky weekend: Dec 11 to 13, 2026",
+  "description": "What’s on from Britannia Beach to Pemberton this weekend: holiday markets, Santa visits, concerts, comedy and a first day on snow.",
+  "masthead": "Sea to Sky weekend, Dec 11–13",
+  "startDate": "2026-12-11",
+  "endDate": "2026-12-13",
+  "intro": "What’s on from Britannia Beach to Pemberton this weekend: holiday markets, Santa visits, concerts, comedy and a first day on snow.",
+  "days": [
+    {
+      "heading": "Friday, December 11",
+      "countLabel": "9 happenings",
+      "towns": [
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "4:00–8:00 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "101 Church Street, Britannia Beach",
+              "blurb": "Free holiday market with Sea to Sky makers: woodwork, candles, textiles, stationery and handmade gifts, alongside the village light display.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "corridorninetynine.com: Sea to Sky Christmas calendar",
+                  "href": "https://corridorninetynine.com/things-to-do/sea-sky-christmas-events-squamish-whistler-pemberton/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "9:00 PM",
+              "timeTone": "clock",
+              "name": "Emotionz: Imagination is A Hell of A Drug",
+              "venue": "Trickster's Hideout, 38005 Cleveland Ave, Squamish",
+              "blurb": "Rapper Emotionz closes a 45-date tour with live rap, beatboxing and DJs; hip hop to midnight, bass music to 2 AM. Cover $15.",
+              "sources": [
+                {
+                  "label": "trickstershideout.ca: December events",
+                  "href": "https://trickstershideout.ca/events/"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Tickets $15"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "Opening day",
+              "timeTone": "span",
+              "name": "Passenger Bobsleigh Winter Season Opens",
+              "venue": "Whistler Sliding Centre, Whistler",
+              "blurb": "First day of winter passenger bobsleigh rides down the 2010 Olympic track with a trained pilot; rides run to April 4, 2027, with a holiday blackout Dec 21–Jan 3. Book ahead.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "warnings": [
+                "Time not listed, book ahead online"
+              ]
+            },
+            {
+              "time": "1:00 PM",
+              "timeTone": "clock",
+              "name": "Weekly Public Guided Architectural Tour",
+              "venue": "Audain Art Museum, 4350 Blackcomb Way, Whistler",
+              "blurb": "Hour-long docent-led architecture tour; included with admission, register when buying tickets.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            },
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "Dreamcatcher Workshop",
+              "venue": "Squamish Lil'wat Cultural Centre, Whistler",
+              "blurb": "Weave your own dreamcatcher with the centre's Cultural Ambassadors.",
+              "sources": [
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "warnings": [
+                "Time not listed on the source calendar"
+              ]
+            },
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "A Visit with Santa",
+              "venue": "Nita Lake Lodge, Whistler",
+              "blurb": "Family holiday visit and photo with Santa (also Dec 18).",
+              "sources": [
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "warnings": [
+                "Time not listed on the source calendar"
+              ]
+            },
+            {
+              "time": "5:30 PM",
+              "timeTone": "clock",
+              "name": "Art of the Cocktail: Celebrating Emily Carr's Birthday",
+              "venue": "Audain Art Museum, Whistler",
+              "blurb": "Evening cocktail event marking Emily Carr's birthday and her paintings of BC forests and coastline. Ages 19+; $35, or $20 for members, including museum admission that day.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "badges": [
+                "19+"
+              ]
+            },
+            {
+              "time": "6:30 PM & 8:30 PM",
+              "timeTone": "clock",
+              "name": "Candlelight Concerts: Hans Zimmer / Queen vs. ABBA",
+              "venue": "Maury Young Arts Centre, Whistler",
+              "blurb": "Candlelit tribute concerts: The Best of Hans Zimmer at 6:30 PM, then Queen vs. ABBA at 8:30 PM.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ]
+            },
+            {
+              "time": "7:00–10:00 PM",
+              "timeTone": "clock",
+              "name": "Fluid Fridays",
+              "venue": "Après Après, Whistler",
+              "blurb": "Friday nights with a rotation of live DJs and bands and après-hour deals.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Saturday, December 12",
+      "countLabel": "14 happenings",
+      "towns": [
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "10:00 AM–3:00 PM",
+              "timeTone": "clock",
+              "name": "A Magic Haul-iday: Santa at Britannia Mine Museum",
+              "venue": "Britannia Mine Museum, 150 Copper Drive, Britannia Beach",
+              "blurb": "Free lower-site access: visit Santa in the decorated Machine Shop, take your own photos, write a letter to Santa and try gold panning. Underground Tour and BOOM! Show cost extra.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Free, donations welcome, no booking required"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "9:00 AM",
+              "timeTone": "clock",
+              "name": "Squamish Mamquam Parkrun",
+              "venue": "Mamquam River, Squamish (park at Canadian Tire)",
+              "blurb": "Free, volunteer-run timed 5 km on a flat gravel double loop; walkers welcome. Register once at parkrun.ca for a barcode.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "10:00 AM–2:00 PM",
+              "timeTone": "clock",
+              "name": "Squamish Farmers' Market, Winter Edition",
+              "venue": "Junction Park, downtown Squamish",
+              "blurb": "Local farmers, food makers, crafts and buskers; the winter market runs Saturdays to Dec 19.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            },
+            {
+              "time": "10:00 AM–4:00 PM",
+              "timeTone": "clock",
+              "name": "Enchanted Forest at Squamish Canyon",
+              "venue": "Squamish Canyon, Squamish",
+              "blurb": "Hunt for hidden forest figures along the boardwalk, with a holiday movie on the boardwalk at noon Saturday. Last entry 3 PM; leashed dogs welcome. Runs Thu–Mon to Dec 20.",
+              "sources": [
+                {
+                  "label": "corridorninetynine.com: Sea to Sky Christmas calendar",
+                  "href": "https://corridorninetynine.com/things-to-do/sea-sky-christmas-events-squamish-whistler-pemberton/"
+                },
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                }
+              ],
+              "badges": [
+                "Ticketed"
+              ]
+            },
+            {
+              "time": "11 AM, 1, 3 & 5 PM",
+              "timeTone": "clock",
+              "name": "North Pole Express",
+              "venue": "Railway Museum of BC, 39645 Government Road, Squamish",
+              "blurb": "Christmas train ride with onboard entertainment, cookies and Santa and Mrs. Claus. Reserved seats; the 5 PM dusk run costs more.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "corridorninetynine.com: Sea to Sky Christmas calendar",
+                  "href": "https://corridorninetynine.com/things-to-do/sea-sky-christmas-events-squamish-whistler-pemberton/"
+                }
+              ],
+              "badges": [
+                "Tickets $48.76–$75.26"
+              ]
+            },
+            {
+              "time": "7:00 PM",
+              "timeTone": "clock",
+              "name": "Pillow Talk: A Stand Up Comedy Show",
+              "venue": "Trickster's Hideout, Squamish",
+              "blurb": "Slumber-party-themed stand-up with hosts Niki Mohrdar and Cass Furman and Vancouver comedians; pyjamas welcome. Tickets $15–$20 via Eventbrite.",
+              "sources": [
+                {
+                  "label": "trickstershideout.ca: December events",
+                  "href": "https://trickstershideout.ca/events/"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Tickets $15–$20"
+              ]
+            },
+            {
+              "time": "7:30 PM",
+              "timeTone": "clock",
+              "name": "Sea to Sky Singers: A Dickens Christmas",
+              "venue": "St. John the Divine Anglican Church, 1930 Diamond Rd, Squamish",
+              "blurb": "Squamish's community choir celebrates Dickens and Victorian Christmas traditions, with readings and choral repertoire. Also Sunday at 2 PM.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "allevents.in: Squamish events",
+                  "href": "https://allevents.in/squamish"
+                }
+              ]
+            },
+            {
+              "time": "9:00 PM",
+              "timeTone": "clock",
+              "name": "Classics Reloaded",
+              "venue": "Trickster's Hideout, Squamish",
+              "blurb": "80s, 90s and 00s hits with music videos, hosted by DJ Frankie V, after the comedy show. Suggested cover $5–$10.",
+              "sources": [
+                {
+                  "label": "trickstershideout.ca: December events",
+                  "href": "https://trickstershideout.ca/events/"
+                }
+              ],
+              "badges": [
+                "Cover $5–$10"
+              ]
+            },
+            {
+              "time": "9:00 PM",
+              "timeTone": "clock",
+              "name": "The Hairfarmers",
+              "venue": "Brackendale Art Gallery, Brackendale (Squamish)",
+              "blurb": "Whistler favourites bring vocal harmonies, guitar, percussion and crowd-pleasing covers to Brackendale.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                }
+              ],
+              "badges": [
+                "Tickets $25–$30"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "8:30 AM",
+              "timeTone": "clock",
+              "name": "Whistler Blackcomb Never Ever Days",
+              "venue": "Garibaldi Lift Co., Whistler Village",
+              "blurb": "A $25 first day on snow for adults who have never skied or snowboarded: full-day beginner lesson, learning-area lift ticket and rentals. Registration required; also Sunday.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "badges": [
+                "$25, registration required"
+              ]
+            },
+            {
+              "time": "Final day",
+              "timeTone": "span",
+              "name": "$100 and Under Art Show, last day",
+              "venue": "The Point Artist-Run Centre, Alta Lake, Whistler",
+              "blurb": "Fundraising show and sale where every original piece, from paintings to jewellery and ceramics, is $100 or less.",
+              "sources": [
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "warnings": [
+                "Hours not listed on the source calendar"
+              ]
+            },
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "Veuve Clicquot in the Snow",
+              "venue": "Fairmont Chateau Whistler, The Terrace at Mallard Lounge",
+              "blurb": "The Terrace transforms into a snow beach for the winter Veuve Clicquot pop-up.",
+              "sources": [
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "warnings": [
+                "Time not listed on the source calendar"
+              ]
+            },
+            {
+              "time": "4:00–6:00 PM",
+              "timeTone": "clock",
+              "name": "Saturday DJ at Hy's",
+              "venue": "Hy's Steakhouse & Cocktail Bar, Whistler Village",
+              "blurb": "DJ in the lounge on Saturday afternoons, overlapping lounge happy hour.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemberton",
+          "entries": [
+            {
+              "time": "11:00 AM–1:00 PM",
+              "timeTone": "clock",
+              "name": "Holly Jolly Horse Rides with the Grinch",
+              "venue": "Giddy Up Stables, 7370 Harrow Road, Pemberton",
+              "blurb": "Festive horse rides with a visit from the Grinch, plus the goats and the rest of the herd. All ages; book ahead.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "$35 per person"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sunday, December 13",
+      "countLabel": "16 happenings",
+      "towns": [
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "10:00 AM–3:00 PM",
+              "timeTone": "clock",
+              "name": "A Magic Haul-iday: Santa at Britannia Mine Museum",
+              "venue": "Britannia Mine Museum, 150 Copper Drive, Britannia Beach",
+              "blurb": "Second day this weekend of free lower-site access, Santa in the Machine Shop, hot drinks, letters to Santa and gold panning.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Free, donations welcome, no booking required"
+              ]
+            },
+            {
+              "time": "1:00–5:00 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "101 Church Street, Britannia Beach",
+              "blurb": "Sunday edition of the free makers market, with the village holiday lights, shops and restaurants.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "corridorninetynine.com: Sea to Sky Christmas calendar",
+                  "href": "https://corridorninetynine.com/things-to-do/sea-sky-christmas-events-squamish-whistler-pemberton/"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "8:00 AM",
+              "timeTone": "clock",
+              "name": "Monthly Estuary Bird Count",
+              "venue": "Meet at Howe Sound Inn, Squamish",
+              "blurb": "Nature Squamish's monthly bird survey of the Squamish Estuary, open to all levels. Bring binoculars and dress for the weather.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            },
+            {
+              "time": "11 AM, 1, 3 & 5 PM",
+              "timeTone": "clock",
+              "name": "North Pole Express",
+              "venue": "Railway Museum of BC, 39645 Government Road, Squamish",
+              "blurb": "Sunday departures for the Christmas train ride with Santa and Mrs. Claus; reserved seats.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "corridorninetynine.com: Sea to Sky Christmas calendar",
+                  "href": "https://corridorninetynine.com/things-to-do/sea-sky-christmas-events-squamish-whistler-pemberton/"
+                }
+              ],
+              "badges": [
+                "Tickets $48.76–$75.26"
+              ]
+            },
+            {
+              "time": "11:00 AM–2:00 PM",
+              "timeTone": "clock",
+              "name": "Eponas Acres Christmas Fundraiser",
+              "venue": "Eponas Acres, 15060 Squamish Valley Road, Upper Squamish Valley",
+              "blurb": "Festive afternoon with the horses at the Upper Squamish Valley farm after a challenging flood season.",
+              "sources": [
+                {
+                  "label": "mortgageswithtara.ca: Christmas events guide",
+                  "href": "https://www.mortgageswithtara.ca/blog/christmas-events-in-squamish-and-whistler-2026-a-locals-guide"
+                },
+                {
+                  "label": "allevents.in: Squamish events",
+                  "href": "https://allevents.in/squamish"
+                }
+              ]
+            },
+            {
+              "time": "1:00–5:00 PM",
+              "timeTone": "clock",
+              "name": "House of Lager Christmas Market",
+              "venue": "House of Lager, 37020 Village Crescent, Squamish",
+              "blurb": "Second annual Christmas market at the downtown waterfront brewery, with local makers and creators.",
+              "sources": [
+                {
+                  "label": "mortgageswithtara.ca: Christmas events guide",
+                  "href": "https://www.mortgageswithtara.ca/blog/christmas-events-in-squamish-and-whistler-2026-a-locals-guide"
+                }
+              ]
+            },
+            {
+              "time": "2:00 PM",
+              "timeTone": "clock",
+              "name": "Sea to Sky Singers: A Dickens Christmas",
+              "venue": "St. John the Divine Anglican Church, 1930 Diamond Rd, Squamish",
+              "blurb": "Sunday matinee of the community choir's Dickens Christmas concert.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "allevents.in: Squamish events",
+                  "href": "https://allevents.in/squamish"
+                }
+              ]
+            },
+            {
+              "time": "5:00 PM",
+              "timeTone": "clock",
+              "name": "Ted Kim Live at The Backyard",
+              "venue": "The Backyard pub, Squamish",
+              "blurb": "Chilliwack singer-songwriter Ted Kim plays a free Sunday set of folk and alt-rock.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Free"
+              ]
+            },
+            {
+              "time": "8:00 PM",
+              "timeTone": "clock",
+              "name": "The National Forest",
+              "venue": "Brackendale Art Gallery, Brackendale (Squamish)",
+              "blurb": "Folk band The National Forest plays a Sunday evening set of harmony-rich songs.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                }
+              ],
+              "badges": [
+                "Tickets $25–$27"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "8:30 AM",
+              "timeTone": "clock",
+              "name": "Whistler Blackcomb Never Ever Days",
+              "venue": "Garibaldi Lift Co., Whistler Village",
+              "blurb": "Second day of the $25 first-day-on-snow package for adult beginners: lesson, learning-area lift ticket and rentals. Registration required.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ],
+              "badges": [
+                "$25, registration required"
+              ]
+            },
+            {
+              "time": "11:00 AM",
+              "timeTone": "clock",
+              "name": "Christmas Wreaths & Festive Cocktails",
+              "venue": "Whistler Racket Club, Whistler",
+              "blurb": "Make your own holiday wreath, with a festive cocktail and appetizers. Tickets on Eventbrite.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                },
+                {
+                  "label": "whistler.com: events calendar",
+                  "href": "https://www.whistler.com/events/calendar/"
+                }
+              ]
+            },
+            {
+              "time": "1:00–3:00 PM",
+              "timeTone": "clock",
+              "name": "Sunday Scribbles, Family Art-Making Sessions",
+              "venue": "Audain Art Museum, Whistler",
+              "blurb": "Drop-in family art-making tied to nature and the art on display; supplies included, free with admission, no registration.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "badges": [
+                "Free with admission"
+              ]
+            },
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "Whistler Olympic Park: Ski & Equipment Demo Day",
+              "venue": "Whistler Olympic Park, Callaghan Valley",
+              "blurb": "Ski and equipment demo day at the Olympic Park.",
+              "sources": [
+                {
+                  "label": "seatoskylife.com: what's happening",
+                  "href": "https://seatoskylife.com/whatshappening"
+                }
+              ],
+              "warnings": [
+                "Time not listed on the source calendar"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemberton",
+          "entries": [
+            {
+              "time": "From 10:00 AM",
+              "timeTone": "clock",
+              "name": "Christmas Market @ North Arm Farm",
+              "venue": "North Arm Farm, Pemberton",
+              "blurb": "Holiday market with a rotating lineup of local makers, growers and artisans against the farm fields and Mount Currie.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            },
+            {
+              "time": "Time not listed",
+              "timeTone": "span",
+              "name": "Christmas at Birken House Bakery",
+              "venue": "Birken House Bakery, Portage Road, Birken (north of Pemberton)",
+              "blurb": "Outdoor Christmas market: local food and craft vendors, festive treats, warm drinks by the fire and Santa greeting families.",
+              "sources": [
+                {
+                  "label": "tourismpembertonbc.com: Pemberton events",
+                  "href": "https://www.tourismpembertonbc.com/pemberton-events"
+                },
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ],
+              "warnings": [
+                "Date conflict: Tourism Pemberton lists Sun Dec 13 with no time; another listing shows Sat Dec 12 at 11 AM. Confirm before you go"
+              ]
+            },
+            {
+              "time": "3:00 PM",
+              "timeTone": "clock",
+              "name": "Sunday Meat Draw at the Pemberton Legion",
+              "venue": "Pemberton Legion, Pemberton",
+              "blurb": "Long-running Sunday meat draw in the lounge; proceeds support local causes such as the food bank, Christmas hampers and youth sport.",
+              "sources": [
+                {
+                  "label": "whistlerroam.com: this weekend",
+                  "href": "https://whistlerroam.com/whats-on/this-weekend"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Confirm before you go. Times were researched on Dec 9, 2026 from the source pages linked above. Check the event pages directly before heading out, especially listings marked with time warnings.",
+    "Events without stated times were listed on their source calendars with no start time given; the Birken House Bakery market had conflicting dates across sources, as flagged on its card."
+  ]
+}
