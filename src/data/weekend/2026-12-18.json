@@ -1,0 +1,233 @@
+{
+  "slug": "2026-12-18",
+  "title": "Sea to Sky weekend: Dec 18 to 20, 2026",
+  "description": "Hand-picked by locals. Five things worth doing this weekend, from Britannia Beach up to Whistler. No long list this time, just the good stuff.",
+  "masthead": "Sea to Sky weekend, Dec 18–20",
+  "startDate": "2026-12-18",
+  "endDate": "2026-12-20",
+  "updated": "2026-12-16T15:45:00-07:00",
+  "intro": "Hand-picked by locals. Five things worth doing this weekend, from Britannia Beach up to Whistler. No long list this time, just the good stuff.",
+  "days": [
+    {
+      "heading": "Friday, December 18",
+      "countLabel": "3 happenings",
+      "towns": [
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "Fri 4 to 8 PM, Sun 1 to 5 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "Britannia Village, 101 Church St., Britannia Beach",
+              "blurb": "Makers from along the Sea to Sky selling woodwork, candles, textiles and other handmade gifts, plus the village holiday light display. Friday and Sunday are the last two markets of the season.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "Fri to Sun, 10 AM to 4 PM",
+              "timeTone": "clock",
+              "name": "Enchanted Forest at Squamish Canyon",
+              "venue": "Squamish Canyon, 39180 Powerhouse Springs Rd., Squamish",
+              "blurb": "A holiday walk along the elevated boardwalk, keeping an eye out for a little holiday magic along the way. From Saturday there are holiday movies at noon and a craft table from 11 AM to 2 PM. Last entry is 3 PM.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "ticketed"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "Fri 6 to 8 PM, Sat noon to 2 PM",
+              "timeTone": "clock",
+              "name": "The Story of the Nutcracker",
+              "venue": "Maury Young Arts Centre, 4335 Blackcomb Way, Whistler",
+              "blurb": "Pemberton Dance Studio's local dancers take on the classic holiday ballet, a two-hour show for all ages. Doors open at 4:30 PM Friday and 10:30 AM Saturday.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "ticketed"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Saturday, December 19",
+      "countLabel": "4 happenings",
+      "towns": [
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "Sat 11 AM to 5 PM",
+              "timeTone": "clock",
+              "name": "Howe Sound Brewing Winter Craft Market",
+              "venue": "Firebread Event Space, Howe Sound Inn & Brewing, 37801 Cleveland Ave., Squamish",
+              "blurb": "Local vendors with handmade crafts and holiday gifts, with views of the Chief and eight Howe Sound beers on tap. Entry is by donation, with proceeds going to Community Christmas Care.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "entry by donation"
+              ]
+            },
+            {
+              "time": "Fri to Sun, 10 AM to 4 PM",
+              "timeTone": "clock",
+              "name": "Enchanted Forest at Squamish Canyon",
+              "venue": "Squamish Canyon, 39180 Powerhouse Springs Rd., Squamish",
+              "blurb": "A holiday walk along the elevated boardwalk, keeping an eye out for a little holiday magic along the way. From Saturday there are holiday movies at noon and a craft table from 11 AM to 2 PM. Last entry is 3 PM.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "ticketed"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "Fri 6 to 8 PM, Sat noon to 2 PM",
+              "timeTone": "clock",
+              "name": "The Story of the Nutcracker",
+              "venue": "Maury Young Arts Centre, 4335 Blackcomb Way, Whistler",
+              "blurb": "Pemberton Dance Studio's local dancers take on the classic holiday ballet, a two-hour show for all ages. Doors open at 4:30 PM Friday and 10:30 AM Saturday.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "ticketed"
+              ]
+            },
+            {
+              "time": "Sat and Sun, 10 AM to 5 PM",
+              "timeTone": "clock",
+              "name": "Wintersphere opens",
+              "venue": "Whistler Conference Centre, 4010 Whistler Way",
+              "blurb": "The free indoor holiday pop-up opens Saturday, with Santa visits, entertainers, kids' crafts, bouncy castles, a holiday maze and the Candy Cane Café. It runs to Jan 2, closed Christmas Day.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "free"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sunday, December 20",
+      "countLabel": "3 happenings",
+      "towns": [
+        {
+          "name": "Britannia Beach",
+          "entries": [
+            {
+              "time": "Fri 4 to 8 PM, Sun 1 to 5 PM",
+              "timeTone": "clock",
+              "name": "Britannia Village Holiday Makers Market",
+              "venue": "Britannia Village, 101 Church St., Britannia Beach",
+              "blurb": "Makers from along the Sea to Sky selling woodwork, candles, textiles and other handmade gifts, plus the village holiday light display. Friday and Sunday are the last two markets of the season.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "free"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Squamish",
+          "entries": [
+            {
+              "time": "Fri to Sun, 10 AM to 4 PM",
+              "timeTone": "clock",
+              "name": "Enchanted Forest at Squamish Canyon",
+              "venue": "Squamish Canyon, 39180 Powerhouse Springs Rd., Squamish",
+              "blurb": "A holiday walk along the elevated boardwalk, keeping an eye out for a little holiday magic along the way. From Saturday there are holiday movies at noon and a craft table from 11 AM to 2 PM. Last entry is 3 PM.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "ticketed"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whistler",
+          "entries": [
+            {
+              "time": "Sat and Sun, 10 AM to 5 PM",
+              "timeTone": "clock",
+              "name": "Wintersphere opens",
+              "venue": "Whistler Conference Centre, 4010 Whistler Way",
+              "blurb": "The free indoor holiday pop-up opens Saturday, with Santa visits, entertainers, kids' crafts, bouncy castles, a holiday maze and the Candy Cane Café. It runs to Jan 2, closed Christmas Day.",
+              "sources": [
+                {
+                  "label": "bestseatosky.com/weekend",
+                  "href": "https://bestseatosky.com/weekend"
+                }
+              ],
+              "badges": [
+                "free"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Confirm before you go. Times were checked on Dec 16, 2026 against each venue's own page. Check directly before heading out, especially anything that depends on snow or weather."
+  ]
+}
